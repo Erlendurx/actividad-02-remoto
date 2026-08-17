@@ -4,3 +4,4 @@ Materias cursadas:
 	- Estructura de computadores II
 	- Calculo II
 	- Estadística I
+	- Análisis de Sistemas
