@@ -1,0 +1,4 @@
+Tecnologias que se usaran en el semestre:
+	- Git
+	- GitHub
+	- VS Code
