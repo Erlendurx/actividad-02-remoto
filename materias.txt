@@ -2,3 +2,5 @@ Materias cursadas:
 	- Actualización Tecnológica
 	- Base de datos II
 	- Estructura de computadores II
+	- Calculo II
+	- Estadística I
