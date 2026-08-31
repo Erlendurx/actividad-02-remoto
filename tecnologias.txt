@@ -4,3 +4,14 @@ Tecnologias que se usaran en el semestre:
 	- VS Code
 	- Vercel
 	- MySQL
+Tecnologias que conozco:
+	-Git
+	-GitHub
+	-Unity
+	-Unreal Engine
+Tecnologias que deseo aprender:
+	-Phyton
+	-Vim
+	-Obsydian
+	-Notion
+	-Cobol
